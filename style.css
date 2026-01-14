@@ -1,0 +1,148 @@
+.logo img {
+  width: 200px;   
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  cursor: url("../assets/images/cursor1.png") 16 16, auto;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0px;
+}
+
+@font-face {
+  font-family: "Arbotek Bold";
+  src: url("../fonts/Arbotek-Bold.woff2") format("woff2"),
+       url("../fonts/Arbotek-Bold.woff") format("woff"),
+       url("../fonts/Arbotek-Bold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Apply only to headers */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Arbotek Bold", sans-serif;
+}
+
+.cat-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cat-card {
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  width: 200px;
+  transition: transform 0.2s;
+}
+
+.cat-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.cat-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7efdc;
+}
+
+.navbar {
+  background: #f4ae5f;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+
+  padding: 16px 0; /* ✅ vertical padding only */
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px 200px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+input[type = checkbox]  {
+  width: auto;
+  padding: 0;
+  margin-top: 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #f4ae5f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #be6908;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+footer {
+    width: auto; 
+    height: 50px; 
+    background-color: #f4ae5f; 
+    text-align: center; 
+    line-height: 50px; 
+    min-width:max-content;
+ }

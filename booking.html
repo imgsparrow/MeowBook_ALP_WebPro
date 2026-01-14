@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MeowBook | Cat Cafe Reservation</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+     <!-- Header -->
+  <header class="navbar">
+    <br>
+    <a href="./index.html" class="logo">
+        <img src="./assets/images/meowbook-logo.png" alt="MeowBook Logo">
+    </a>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container terms-container">
+      <a href="./index.html" class="logo">
+          <img src="./assets/images/catcafe-logo.png" alt="Cat Cafe">
+      </a></br></br></br></br>
+    <!-- Cat Availability Section -->
+    <section class="cat-info">
+      <h2>Cat Availability</h2>
+      <div id="catAvailability">
+        <p>Select date & time to see available cats 🐱</p>
+      </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="reservation-form">
+      <h2>Make a Reservation</h2>
+
+      <form id="bookingForm" action="../php/insert.php" method="POST">
+
+<!--   <label>
+    Visit Date & Time
+    <input
+      type="text"
+      name="visit_datetime"
+      id="visitDateTime"
+      placeholder="Select date & time"
+      required
+    />
+  </label> -->
+
+<!--   <label>
+    Number of Guests (1–4)
+    <input
+      type="number"
+      name="guests"
+      id="guests"
+      min="1"
+      max="4"
+      required
+    />
+  </label> -->
+
+  <label>
+    Full Name
+    <input
+      type="text"
+      name="name"
+      id="name"
+      required
+    />
+  </label>
+
+  <label>
+    Email
+    <input
+      type="email"
+      name="email"
+      id="email"
+      required
+    />
+  </label>
+
+  <label>
+    Phone Number
+    <input
+      type="tel"
+      name="phone"
+      id="phone"
+      required
+    />
+  </label>
+
+  <button type="submit">Reserve Now</button>
+</form>
+
+
+      <p id="message"></p>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="../js/script.js"></script>
+
+
+  <footer>© 2025 Arella - Gita (IMT Batch 6 UC Online)</footer>
+
+</body>
+</html>
